@@ -1,0 +1,19 @@
+{
+  "name": "@ssweens/pi-global-agents-md",
+  "version": "0.1.0",
+  "description": "Load ~/.agents/AGENTS.md into main Pi agent runs",
+  "type": "module",
+  "keywords": ["pi-package", "pi", "agents"],
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "pi": {
+    "extensions": ["./extensions/index.ts"]
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}
